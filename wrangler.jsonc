@@ -1,7 +1,17 @@
-﻿{
+﻿// {
+//     "name": "gradspire",
+//     "compatibility_date": "2026-12-16",
+//     "assets": {
+//         "directory": "./public"
+//     }
+// }
+{
     "name": "gradspire",
+    "main": "src/worker.js",
     "compatibility_date": "2026-12-16",
     "assets": {
-        "directory": "./public"
+        "directory": "./public",
+        "binding": "ASSETS",
+        "run_worker_first": ["/api/*"]
     }
 }
